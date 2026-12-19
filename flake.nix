@@ -88,7 +88,10 @@
                 gcc
                 wget
                 picocom
-                (python3.withPackages (ps: [ ps.pyserial ]))
+                (python3.withPackages (ps: [
+                  ps.pyserial
+                  ps.apycula # gowin_pack (Tang Nano 9K)
+                ]))
               ]
               ++ lib.optional (toolchain != null) toolchain;
 
